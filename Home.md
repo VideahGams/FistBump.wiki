@@ -1,1 +1,14 @@
-WiP
+#  **Modules**
+* [API Challenge](https://github.com/VideahGams/FistBump/wiki/API-Challenge)
+* [Champion](https://github.com/VideahGams/FistBump/wiki/Champion)
+* [Current Game](https://github.com/VideahGams/FistBump/wiki/Current-Game)
+* [Featured Games](https://github.com/VideahGams/FistBump/wiki/Featured-Games)
+* [Game](https://github.com/VideahGams/FistBump/wiki/Game)
+* [League](https://github.com/VideahGams/FistBump/wiki/League)
+* [LoL Static Data](https://github.com/VideahGams/FistBump/wiki/LoL-Static-Data)
+* [LoL Status](https://github.com/VideahGams/FistBump/wiki/LoL-Status)
+* [Match](https://github.com/VideahGams/FistBump/wiki/Match)
+* [Match-History](https://github.com/VideahGams/FistBump/wiki/Match-History)
+* [Stats](https://github.com/VideahGams/FistBump/wiki/Stats)
+* [Summoner](https://github.com/VideahGams/FistBump/wiki/Summoner)
+* [Team](https://github.com/VideahGams/FistBump/wiki/Team)
