@@ -1,4 +1,4 @@
-#  **Modules**
+#  **Methods**
 * [API Challenge](https://github.com/VideahGams/FistBump/wiki/API-Challenge)
 * [Champion](https://github.com/VideahGams/FistBump/wiki/Champion)
 * [Current Game](https://github.com/VideahGams/FistBump/wiki/Current-Game)
